@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- me time - page by Layan (member 3) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saved Plans | me time</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+<!-- header: copy this part to every page, change only the class="active" -->
+  <header>
+    <div class="container">
+      <a class="brand" href="index.html">me time<span>.</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="plan.html">Plan</a></li>
+          <li><a href="recommendations.html">Explore</a></li>
+          <li><a class="active" href="saved-plans.html">Saved</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- end header -->
+
+  <main id="main">
+    <div class="container plan-page">
+
+      <div class="page-title">
+        <h1>Saved Plans</h1>
+        <p>Plans you saved before, ready to look at again.</p>
+      </div>
+
+      <div class="message" id="saved-info" role="status">Loading your saved plans...</div>
+
+      <div id="saved-content" hidden>
+      <p class="swipe-note">Swipe the table sideways to see all columns.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Your saved plans</caption>
+          <thead>
+            <tr>
+              <th scope="col">Plan</th>
+              <th scope="col">Saved on</th>
+              <th scope="col">Activities</th>
+              <th scope="col">Time</th>
+              <th scope="col">Cost</th>
+              <th scope="col">Delete</th>
+            </tr>
+          </thead>
+          <tbody id="saved-rows"></tbody>
+        </table>
+      </div>
+      </div>
+
+      <p>
+        <a class="btn" href="plan.html">Plan a new break</a>
+      </p>
+
+    </div>
+  </main>
+
+  <!-- footer: copy this part to every page -->
+  <footer>
+    <p>&copy; 2026 me time - Web Development course project</p>
+  </footer>
+  <!-- end footer -->
+
+  <script src="js/saved-plans.js"></script>
+</body>
+</html>

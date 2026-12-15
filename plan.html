@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- me time - page by Lamar Batouk -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan Your Break | me time</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+<!-- header: copy this part to every page, change only the class="active" -->
+  <header>
+    <div class="container">
+      <a class="brand" href="index.html">me time<span>.</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="plan.html">Plan</a></li>
+          <li><a href="recommendations.html">Explore</a></li>
+          <li><a href="saved-plans.html">Saved</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- end header -->
+
+  <main id="main">
+    <div class="container plan-page">
+
+      <div class="page-title">
+        <h1>Plan Your Break</h1>
+        <p>Answer four quick questions and we will find activities that fit.</p>
+      </div>
+
+      <div class="form-box">
+        <h2>Your break</h2>
+
+        <!-- The form sends the answers to recommendations.html in the address bar (method="get").
+             Field names (time, budget, city, mood) are agreed with the team: do not change them. -->
+        <form action="recommendations.html" method="get" onsubmit="return validateForm();">
+
+          <label for="time">Free time (minutes)</label><br>
+          <input type="text" id="time" name="time" inputmode="numeric" autocomplete="off" placeholder="e.g. 120">
+          <p class="hint">Whole number between 15 and 480 minutes.</p>
+
+          <label for="budget">Budget (SAR)</label><br>
+          <input type="text" id="budget" name="budget" inputmode="numeric" autocomplete="off" placeholder="e.g. 50">
+          <p class="hint">Whole number from 0 to 1000. Enter 0 to see free activities only.</p>
+
+          <label for="city">City</label><br>
+          <select id="city" name="city">
+            <option value="">Choose a city</option>
+            <option value="makkah">Makkah</option>
+            <option value="jeddah">Jeddah</option>
+          </select>
+
+          <fieldset>
+            <legend>What is your mood?</legend>
+            <input class="radio" type="radio" id="calm" name="mood" value="calm">
+            <label for="calm">Calm</label>
+            <input class="radio" type="radio" id="study" name="mood" value="study">
+            <label for="study">Study</label>
+            <input class="radio" type="radio" id="fun" name="mood" value="fun">
+            <label for="fun">Fun</label>
+            <input class="radio" type="radio" id="food" name="mood" value="food">
+            <label for="food">Food</label>
+          </fieldset>
+
+          <p><input class="btn" type="submit" value="Find activities"></p>
+        </form>
+      </div>
+
+      <div class="tips-box">
+        <h2>How we choose</h2>
+        <ul>
+          <li>We only show activities that fit your free time.</li>
+          <li>We skip anything above your budget.</li>
+          <li>We look at places in your city that match your mood.</li>
+          <li>Leave a few spare minutes so you are not late.</li>
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- footer: copy this part to every page -->
+  <footer>
+    <p>&copy; 2026 me time - Web Development course project</p>
+  </footer>
+  <!-- end footer -->
+
+  <script src="js/plan.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- me time - page by Layan (member 3) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Plan | me time</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+<!-- header: copy this part to every page, change only the class="active" -->
+  <header>
+    <div class="container">
+      <a class="brand" href="index.html">me time<span>.</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="plan.html">Plan</a></li>
+          <li><a href="recommendations.html">Explore</a></li>
+          <li><a href="saved-plans.html">Saved</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- end header -->
+
+  <main id="main">
+    <div class="container plan-page">
+
+      <div class="page-title">
+        <h1>My Plan</h1>
+        <p>Your chosen activities in order, with the time and cost of each one.</p>
+      </div>
+
+      <div class="message" id="plan-info" role="status">Loading your plan...</div>
+
+      <!-- shown only when the plan has activities -->
+      <div id="plan-content" hidden>
+
+        <p class="swipe-note">Swipe the table sideways to see all columns.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Selected activities for this break</caption>
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Time slot</th>
+                <th scope="col">Activity</th>
+                <th scope="col">Type</th>
+                <th scope="col">District</th>
+                <th scope="col">Cost</th>
+                <th scope="col">Remove</th>
+              </tr>
+            </thead>
+            <tbody id="plan-rows"></tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Total</td>
+                <td colspan="3" id="total-time"></td>
+                <td colspan="2" id="total-cost"></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="save-box">
+          <h2>Save this plan</h2>
+          <form onsubmit="return savePlan();">
+            <label for="plan-name">Plan name</label><br>
+            <input type="text" id="plan-name" name="plan_name" maxlength="50" placeholder="e.g. Between lectures">
+            <p class="hint">Up to 50 characters.</p>
+            <p><input class="btn" type="submit" value="Save plan"></p>
+          </form>
+          <div class="message" id="save-message" role="status" hidden></div>
+        </div>
+
+      </div>
+
+      <p>
+        <a class="btn" href="recommendations.html">Back to Explore</a>
+        <a class="btn" href="saved-plans.html">Saved Plans</a>
+      </p>
+
+    </div>
+  </main>
+
+  <!-- footer: copy this part to every page -->
+  <footer>
+    <p>&copy; 2026 me time - Web Development course project</p>
+  </footer>
+  <!-- end footer -->
+
+  <script src="js/my-plan.js"></script>
+</body>
+</html>
